@@ -65,7 +65,7 @@
 	"vars": {
 		// Your deployment's public URL (sign-in links, passkeys, the SNS endpoint).
 		"BETTER_AUTH_URL": "https://mailroom.pulkitpareekofficial.workers.dev",
-		"AWS_REGION": "us-east-1",
+		"AWS_REGION": "ap-south-1",
 		// Days in the dashboard and the daily counters are this time zone's days.
 		"TIMEZONE": "Asia/Kolkata",
 		// The platform's own emails (sign-in codes, invitations, alerts): sent by Cloudflare's Email
