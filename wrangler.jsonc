@@ -64,17 +64,17 @@
 	"triggers": { "crons": ["* * * * *"] },
 	"vars": {
 		// Your deployment's public URL (sign-in links, passkeys, the SNS endpoint).
-		"BETTER_AUTH_URL": "https://mailroom.example.com",
+		"BETTER_AUTH_URL": "https://mailroom.pulkitpareekofficial.workers.dev",
 		"AWS_REGION": "us-east-1",
 		// Days in the dashboard and the daily counters are this time zone's days.
-		"TIMEZONE": "UTC",
+		"TIMEZONE": "Asia/Kolkata",
 		// The platform's own emails (sign-in codes, invitations, alerts): sent by Cloudflare's Email
 		// Sending (SYSTEM_EMAIL) from SYSTEM_FROM, a domain onboarded in Email Service in this
 		// account; if that fails, by SES from SYSTEM_FROM_SES, a domain verified in Mailroom or SES.
 		"SYSTEM_FROM": "",
 		"SYSTEM_FROM_SES": "",
 		// Who may sign in without an invitation (comma separated). They run the deployment.
-		"ADMIN_EMAILS": "you@example.com",
+		"ADMIN_EMAILS": "pulkit@thefoundersweb.com",
 		// Where errors go (src/server/sentry.ts, src/lib/sentry.ts): the Sentry project's DSN, also
 		// built into the dashboard's code. Empty: no error tracking.
 		"SENTRY_DSN": "",
@@ -83,7 +83,7 @@
 		// Maximum confirmation emails per form in a rolling hour from the sign-up API.
 		"SIGNUP_API_PER_HOUR": "60",
 		// The AWS account's maximum send rate (emails per second), from the SES console.
-		"MAX_SEND_RATE": "14",
+		"MAX_SEND_RATE": "16",
 		// Days kept: email bodies (compressed), API request logs and everything else.
 		"BODY_RETENTION_DAYS": "7",
 		"REQUEST_LOG_RETENTION_DAYS": "30",
